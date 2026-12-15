@@ -1716,6 +1716,18 @@
     "pdf": "https://cdn.nipscern.com/publications/tcc-2025-tiago-de-castro.pdf"
   },
   {
+    "id": "tcc-2026-Clethie-Ngatsono",
+    "title": "Implementação de uma rede neural convolucional para estimativa de amplitude de sinais do TileCal no processador SAPHO em FPGA",
+    "authors": ["Clethie Sediacias Bisseyou Ngatsono"],
+    "journal": "",
+    "year": 2026, 
+    "type": "undergraduate thesis",
+    "doi": null,
+    "abstract": "A estimativa da amplitude de sinais do calorímetro de telhas (TileCal) do experimento ATLAS apoia-se em estimadores lineares, cujo desempenho se degrada sob empilhamento. As redes neurais convolucionais aproximam essa relação de forma não linear, ao custo de muitas operações aritméticas. Este trabalho implementa uma rede convolucional unidimensional, com duas camadas convolucionais e três densas e cerca de onze mil pesos, no processador soft-core SAPHO, cuja arquitetura é gerada sob demanda em FPGA, com o apoio da Aurora Intelligence, a assistente de inteligência artificial da IDE AURORA. A validação é feita em simulação do Verilog gerado pelo ambiente de desenvolvimento. O problema central é de fidelidade numérica: o modelo treinado em Python precisa ser reproduzido em uma aritmética de ponto flutuante própria, distinta do padrão IEEE 754. A saída do SAPHO reproduz a da referência com erro absoluto médio de 5,15 × 10⁻⁶ sobre vinte janelas de leitura, cerca de cinco passos da resolução da porta de saída, e erro máximo de quinze passos. Em quarenta janelas com pulso, com saídas de 1 a 395 contagens de ADC, o erro relativo fica abaixo de 7,3 × 10⁻⁶. Compilado com a versão 7.0.0 da IDE, o processador ocupa 291 instruções e 11.755 palavras de dados, com 12 das 36 operações da unidade lógica e aritmética efetivamente instanciadas. A comparação entre os modos de arredondamento disponíveis no processador mostra que o truncamento produz desvio sistemático, dezessete vezes maior e sempre de mesmo sinal, enquanto o arredondamento para o valor mais próximo o reduz e atenua seu caráter sistemático, sem eliminá-lo. A reimplementação da inferência em dupla precisão, a partir dos mesmos parâmetros, localiza o desvio remanescente na aritmética do processador, e não na descrição da rede. Com uma versão posterior do compilador, o mesmo programa consome 345.647 ciclos por inferência, e uma reescrita do código conduzida pela própria assistente reduz esse número para 105.073, cerca de 3,3 vezes menos, sem alterar nenhuma das saídas, ao custo de 547 instruções; nesse compilador, a unidade lógica e aritmética passa de 11 para 8 das 36 operações. Evidencia-se a viabilidade de embarcar uma rede convolucional complexa em um soft-core mínimo.",
+    "tags": [""],
+    "pdf": "https://cdn.nipscern.com/publications/tcc-2026-clethie-ngatsono.pdf"
+  },
+  {
     "id": "mest-2014-Luiz-Eduardo-Balabram",
     "title": "Fator de Qualidade para um Calorímetro de Altas Energias Operando com Alta Taxa de Eventos",
     "authors": ["Luiz Eduardo Balabram Filho"],
