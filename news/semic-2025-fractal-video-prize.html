@@ -31,8 +31,8 @@
        the fetch could not start until that stylesheet parsed. -->
   <link rel="preload" href="../assets/fonts/geist-var-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/bodoni-var-latin.woff2" as="font" type="font/woff2" crossorigin>
-  <style>.ph{display:inline-block;width:1em;height:1em;flex-shrink:0;vertical-align:-0.125em}</style><link rel="stylesheet" href="../assets/css/icons/news-post.css?v=259e6b61dc" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="../assets/css/icons/news-post.css?v=259e6b61dc"></noscript>
-  <link rel="stylesheet" href="../assets/css/main.min.css?v=259e6b61dc">
+  <style>.ph{display:inline-block;width:1em;height:1em;flex-shrink:0;vertical-align:-0.125em}</style><link rel="stylesheet" href="../assets/css/icons/news-post.css?v=a000832b38" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="../assets/css/icons/news-post.css?v=a000832b38"></noscript>
+  <link rel="stylesheet" href="../assets/css/main.min.css?v=a000832b38">
 </head>
 <body>
 
@@ -160,11 +160,11 @@
   </script>
 
   <script type="module">
-    import { formatDate, newsLangFlag } from '../assets/js/main.min.js?v=259e6b61dc';
-    import { getLang, t } from '../assets/js/i18n.min.js?v=259e6b61dc';
-    import { newsPostUrl } from '../assets/js/content-links.min.js?v=259e6b61dc';
-    import { mountPostHeart } from '../assets/js/hearts.min.js?v=259e6b61dc';
-    import { ensureMotionLibs, initMotion, revealFailsafe } from '../assets/js/motion.min.js?v=259e6b61dc';
+    import { formatDate, newsLangFlag } from '../assets/js/main.min.js?v=a000832b38';
+    import { getLang, t } from '../assets/js/i18n.min.js?v=a000832b38';
+    import { newsPostUrl } from '../assets/js/content-links.min.js?v=a000832b38';
+    import { mountPostHeart } from '../assets/js/hearts.min.js?v=a000832b38';
+    import { ensureMotionLibs, initMotion, revealFailsafe } from '../assets/js/motion.min.js?v=a000832b38';
 
     /* The cover drifts inside the frame it is clipped by, and nothing else on
        this page moves: a story is running text, and running text is the case
@@ -670,6 +670,14 @@
       renderEditedDate(post.date_edited);
       renderLangFlag(post);
       document.getElementById('post-title').textContent = _tr.title || post.title;
+      // "icon": "confetti" em data/news.json: o ícone de festa depois do título
+      if (post.icon === 'confetti') {
+        const ic = document.createElement('i');
+        ic.className = 'ph ph-confetti';
+        ic.setAttribute('aria-hidden', 'true');
+        ic.style.cssText = 'margin-left:.35em;font-size:.85em;vertical-align:-.08em;background-color:#f5b942';
+        document.getElementById('post-title').append(ic);
+      }
       document.getElementById('post-excerpt').textContent = _tr.excerpt || post.excerpt;
       document.getElementById('post-header').style.display = 'block';
 
@@ -919,8 +927,8 @@
     });
   </script>
 
-  <script type="module" src="../assets/js/main.min.js?v=259e6b61dc"></script>
+  <script type="module" src="../assets/js/main.min.js?v=a000832b38"></script>
 
-  <script src="../assets/js/analytics.min.js?v=259e6b61dc" defer></script>
+  <script src="../assets/js/analytics.min.js?v=a000832b38" defer></script>
 </body>
 </html>

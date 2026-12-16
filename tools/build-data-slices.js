@@ -56,6 +56,7 @@ out.push(write('data/home-news.json', news.slice(0, NEWS_ON_HOME).map((p) => ({
   title: p.title,
   excerpt: p.excerpt,
   image: p.image,
+  icon: p.icon,
   translations: p.translations
     ? Object.fromEntries(Object.entries(p.translations).map(
         ([l, t]) => [l, { title: t.title, excerpt: t.excerpt }]))

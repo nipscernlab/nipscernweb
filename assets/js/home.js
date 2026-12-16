@@ -14,12 +14,12 @@
 
 /* The same URL builders the publications and news pages use, so a paper opened
    from the home lands in the site's own viewer rather than on a raw PDF. */
-import { publicationUrl, newsPostUrl } from './content-links.js?v=259e6b61dc';
-import { scrollToEl } from './smooth-scroll.js?v=259e6b61dc';
+import { publicationUrl, newsPostUrl } from './content-links.js?v=a000832b38';
+import { scrollToEl } from './smooth-scroll.js?v=a000832b38';
 /* The scroll machinery every page shares: entrance failsafe, run-while-visible,
    and the ScrollTrigger setup with the refresh discipline that took three bugs
    to get right. What stays in this file is what only the home page has. */
-import { initMotion, revealFailsafe, stopDrift, ensureMotionLibs } from './motion.js?v=259e6b61dc';
+import { initMotion, revealFailsafe, stopDrift, ensureMotionLibs } from './motion.js?v=a000832b38';
 
 const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
@@ -816,7 +816,7 @@ function renderLab(news, pubs) {
           <span class="ln-dot" aria-hidden="true"></span>
           <span>${esc(lead.category)}</span>
         </div>
-        <h4 class="ln-title">${esc(lt.title)}</h4>
+        <h4 class="ln-title">${esc(lt.title)}${lead.icon === 'confetti' ? '<i class="ph ph-confetti" aria-hidden="true" style="margin-left:.35em;font-size:.9em;vertical-align:-.08em;background-color:#f5b942"></i>' : ''}</h4>
         <p class="ln-excerpt">${esc(lt.excerpt || '')}</p>
         <span class="ln-go"><span class="ln-go-t">${esc(t('home.latest.read', 'Read the story'))}</span><i class="ph ph-arrow-right" aria-hidden="true"></i></span>
       </a>${rest}`;
