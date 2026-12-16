@@ -11,12 +11,12 @@
    answer: up to eight results, the words that matched marked in the title and
    the description, arrows to move, Enter to go, Esc to leave.
    ============================================================ */
-import { SearchIndex, normalize, pick } from './search-engine.js?v=345b7e1937';
-import { t, getLang } from './i18n.js?v=345b7e1937';
-import { holdScroll } from './smooth-scroll.js?v=345b7e1937';
-import { rememberHit, revealHit } from './search-hit.js?v=345b7e1937';
+import { SearchIndex, normalize, pick } from './search-engine.js?v=259e6b61dc';
+import { t, getLang } from './i18n.js?v=259e6b61dc';
+import { holdScroll } from './smooth-scroll.js?v=259e6b61dc';
+import { rememberHit, revealHit } from './search-hit.js?v=259e6b61dc';
 
-const INDEX_URL = new URL('../search/search-index.json?v=345b7e1937', import.meta.url);
+const INDEX_URL = new URL('../search/search-index.json?v=259e6b61dc', import.meta.url);
 
 const ICON = {
   page: 'ph-file-text', section: 'ph-file-text', project: 'ph-cpu', course: 'ph-books',
