@@ -67,9 +67,11 @@ def massa_pela_direcao(c):
 
     px = pt cos φ, py = pt sen φ, pz = pt senh η, e E = √(p² + m²). É assim que a
     coluna M do arquivo bate em todos os eventos; com E, px, py e pz do arquivo,
-    bate em 99,6% deles, porque em 0,4% a energia de um múon não combina com o
-    momento dele. Isso é dedução, tirada dos próprios dados: a página do
-    registro não diz como M foi calculada.
+    bate em 99,6% deles. Nos outros 0,4%, de massa pequena e múons rápidos, M²
+    sai da diferença de dois números grandes, e a energia, guardada com seis
+    algarismos, não tem precisão bastante para ela. Com a energia refeita do px,
+    py e pz do arquivo, a fórmula também bate em todos. Isso é dedução, tirada
+    dos próprios dados: a página do registro não diz como M foi calculada.
     """
     partes = []
     for k in ("1", "2"):

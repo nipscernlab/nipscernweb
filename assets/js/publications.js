@@ -6,10 +6,10 @@
  * by default and revealed per item with a toggle.
  */
 
-import { t, getLang } from './i18n.js?v=0f6da8708e';
-import { pubLangFlag } from './main.js?v=0f6da8708e';
-import { publicationUrl } from './content-links.js?v=0f6da8708e';
-import { renderGrouped, renderFlat, renderStats, renderFeaturedStrip, featuredList, publicationPagePath } from './pub-render.js?v=0f6da8708e';
+import { t, getLang } from './i18n.js?v=01dd2da0bd';
+import { pubLangFlag } from './main.js?v=01dd2da0bd';
+import { publicationUrl } from './content-links.js?v=01dd2da0bd';
+import { renderGrouped, renderFlat, renderStats, renderFeaturedStrip, featuredList, publicationPagePath } from './pub-render.js?v=01dd2da0bd';
 
 /* What the shared renderer needs from this page. The same functions draw the
    list at build time (tools/build-publications.js), so a reader without

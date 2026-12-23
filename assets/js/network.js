@@ -110,7 +110,7 @@ export async function initNetwork(canvas, opts = {}) {
   /* No WebGL, no canvas. The plate over it carries the figures and stays. */
   let THREE;
   try {
-    THREE = await import('./vendor/three.module.min.js?v=0f6da8708e');
+    THREE = await import('./vendor/three.module.min.js?v=01dd2da0bd');
   } catch (e) {
     return null;
   }
