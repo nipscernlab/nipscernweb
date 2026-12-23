@@ -65,7 +65,8 @@ def histograma(M):
 
     As faixas são iguais em escala logarítmica, para os picos de 3 e de 91 GeV
     terem a mesma largura relativa. O eixo vertical também é logarítmico: o fundo
-    cai de milhares para dezenas de eventos por faixa. Cada nome fica acima do
+    cai de centenas para dezenas de eventos por faixa, e só os picos do J/ψ e
+    do Υ passam de mil. Cada nome fica acima do
     pico, longe dos dados, com uma linha fina até ele.
     """
     fig, ax = plt.subplots(figsize=(11, 5.6))

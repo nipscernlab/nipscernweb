@@ -23,7 +23,7 @@
  * in the repository for the day it is wanted back.
  */
 
-import { ensureMotionLibs, initMotion } from './motion.js?v=0f6da8708e';
+import { ensureMotionLibs, initMotion } from './motion.js?v=01dd2da0bd';
 
 const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
