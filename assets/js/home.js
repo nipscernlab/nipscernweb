@@ -14,12 +14,12 @@
 
 /* The same URL builders the publications and news pages use, so a paper opened
    from the home lands in the site's own viewer rather than on a raw PDF. */
-import { publicationUrl, newsPostUrl } from './content-links.js?v=1a3bb2d226';
-import { scrollToEl } from './smooth-scroll.js?v=1a3bb2d226';
+import { publicationUrl, newsPostUrl } from './content-links.js?v=0f6da8708e';
+import { scrollToEl } from './smooth-scroll.js?v=0f6da8708e';
 /* The scroll machinery every page shares: entrance failsafe, run-while-visible,
    and the ScrollTrigger setup with the refresh discipline that took three bugs
    to get right. What stays in this file is what only the home page has. */
-import { initMotion, revealFailsafe, stopDrift, ensureMotionLibs } from './motion.js?v=1a3bb2d226';
+import { initMotion, revealFailsafe, stopDrift, ensureMotionLibs } from './motion.js?v=0f6da8708e';
 
 const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
