@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>try{var l=localStorage.getItem('nipscern_lang');if(l&&['en','pt','fr','no'].indexOf(l)>-1)document.documentElement.lang=l;}catch(e){}</script>
+  <script>/* Efeitos: ?fx=full, ?fx=lite, ?fx=min ou ?fx=no-sky,no-foil,no-glass,no-lenis,no-motion,no-video; sem ?fx nem a escolha do rodapé (localStorage nipscern_fx), o celular abre com o céu parado e economia de dados ou até 2 GB de memória abrem no lite (docs/perf/README.md) */(function(){var d=document.documentElement,N={lite:'sky foil glass lenis',min:'sky foil glass lenis motion video'},v='',n='full',o=[];try{v=new URLSearchParams(location.search).get('fx')||localStorage.getItem('nipscern_fx')||''}catch(e){}if(!v){var c=navigator.connection,m=navigator.deviceMemory;if((c&&c.saveData)||(m&&m<=2))n='lite';else if(matchMedia('(pointer: coarse)').matches)o.push('sky')}v.split(',').forEach(function(t){if(N[t]||t=='full')n=t;else if(t.slice(0,3)=='no-')o.push(t.slice(3))});if(N[n])o=o.concat(N[n].split(' '));d.setAttribute('data-fx',n);o.forEach(function(f){d.classList.add('fx-no-'+f)})})();</script>
+  <title>Google Access Tool | NIPS-CERN</title>
+  <meta name="description" content="What the internal NIPS-CERN tool that connects to Google services reads and writes, where the data is kept, who it is shared with and how to revoke access.">
+
+  <meta property="og:type"  content="website">
+  <meta property="og:url"   content="https://www.nipscern.com/google-access">
+  <meta property="og:title" content="Google Access Tool | NIPS-CERN">
+  <meta property="og:description" content="Description and privacy policy of the internal NIPS-CERN tool that connects to Google services.">
+
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://www.nipscern.com/google-access">
+
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/assets/icons/icon_home_nipscern.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+
+  <link rel="preload" href="assets/fonts/geist-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/bodoni-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <style>.ph{display:inline-block;width:1em;height:1em;flex-shrink:0;vertical-align:-0.125em}</style><link rel="stylesheet" href="assets/css/icons/google-access.css?v=66dc802956" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="assets/css/icons/google-access.css?v=66dc802956"></noscript>
+  <link rel="stylesheet" href="assets/css/main.min.css?v=66dc802956">
+
+  <style>
+    .legal-body {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: var(--sp-12) var(--container-pad);
+    }
+    .legal-body h2 {
+      font-size: var(--text-lg);
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-top: var(--sp-10);
+      margin-bottom: var(--sp-3);
+    }
+    .legal-body p {
+      font-size: var(--text-sm);
+      color: var(--text-secondary);
+      line-height: 1.8;
+      margin-bottom: var(--sp-4);
+    }
+    .legal-body ul {
+      list-style: disc;
+      padding-left: var(--sp-6);
+      margin-bottom: var(--sp-4);
+    }
+    .legal-body li {
+      font-size: var(--text-sm);
+      color: var(--text-secondary);
+      line-height: 1.8;
+      margin-bottom: var(--sp-2);
+    }
+    .legal-updated {
+      font-size: var(--text-xs);
+      color: var(--text-muted);
+      margin-bottom: var(--sp-8);
+    }
+  </style>
+</head>
+<body>
+
+  <a href="#main" class="skip-link" data-i18n="nav.skip">Skip to content</a>
+  <nav id="nav" role="navigation" aria-label="Main navigation"></nav>
+
+  <main id="main">
+
+    <header class="page-hero page-hero--legal" aria-labelledby="google-access-title">
+      <div class="page-hero-inner">
+        <div class="page-hero-grid">
+          <div class="page-hero-text">
+            <div class="eyebrow fade-up">
+              <i class="ph ph-shield-check" aria-hidden="true"></i>
+              <span data-i18n="legal.eyebrow">Legal</span>
+            </div>
+            <h1 class="display-md fade-up" id="google-access-title">Google Access Tool</h1>
+            <p class="body-base fade-up">
+              Description and privacy policy of an internal NIPS-CERN tool that connects to Google services.
+            </p>
+          </div>
+          <figure class="page-hero-accent" aria-hidden="true">
+            <img src="assets/images/undraw/undraw_building-a-website_1wrp.svg" alt="" width="220" height="140" fetchpriority="high" onerror="this.parentElement.style.display='none'">
+          </figure>
+        </div>
+      </div>
+    </header>
+
+    <div class="legal-body">
+
+      <p class="legal-updated">Last updated: 31 December 2026</p>
+
+      <h2>1. What this is</h2>
+      <p>This page describes a small internal program that NIPS-CERN uses to connect to Google services. It is not a public product. It runs on the computer of the group member who uses it, only for that person's own Google accounts, which that person authorizes on Google's sign-in screen. Nobody else can sign up for it. It is separate from this website, which has its own <a href="/privacy" class="text-link">privacy policy</a>.</p>
+
+      <h2>2. What it accesses, and why</h2>
+      <p>The program helps its user handle research administration: finding messages and documents, preparing replies, and keeping track of dates. Depending on the services the user has authorized, it can:</p>
+      <ul>
+        <li>Gmail: search and read messages, download attachments, mark messages as read, prepare drafts, send a draft, move a draft to the trash, and copy a forwarded message into the mailbox in order to reply to it.</li>
+        <li>Google Drive: search, read, download and upload files. A separate permission, with full access, is used to organize the user's own folders.</li>
+        <li>Google Calendar: read and create events.</li>
+        <li>Google Classroom: read classes and coursework, and prepare material as drafts.</li>
+        <li>Google Forms: read responses to forms.</li>
+        <li>Google Docs and Google Sheets: read and edit documents and spreadsheets the user can open.</li>
+      </ul>
+      <p>Some Google permissions are broader than what the program does with them. Messages and files may contain personal data of people who wrote to the user or shared a file with them.</p>
+
+      <h2>3. Use of artificial intelligence</h2>
+      <p>The program is operated with Claude, an AI assistant made by Anthropic. When the assistant reads a message, a file or an event through the program, that content is sent to Anthropic to be processed, under Anthropic's own terms and privacy policy.</p>
+
+      <h2>4. Where the data is kept</h2>
+      <ul>
+        <li>Access tokens issued by Google are stored in a folder of the user's account on that computer, outside any code repository. They stay there until they are deleted or stop being valid.</li>
+        <li>Downloaded files are saved on the same computer. Some are kept in the group's document storage, on Microsoft OneDrive.</li>
+        <li>Notes taken from messages, such as names, subjects and deadlines, may be kept in private repositories on GitHub with restricted access.</li>
+      </ul>
+      <p>We keep this material for as long as the work it refers to requires.</p>
+
+      <h2>5. Who the data is shared with</h2>
+      <p>Besides Google itself, data reaches the services named above: Anthropic, Microsoft and GitHub. Drafts and shared files also reach the people the user chooses to send them to. We do not sell the data, use it for advertising, or use it to train AI models of our own. The use of Google data is meant to follow the Google API Services User Data Policy, including its Limited Use requirements.</p>
+
+      <h2>6. How to revoke access</h2>
+      <p>The user can remove the program's access at any time at <a href="https://myaccount.google.com/connections" target="_blank" rel="noopener" class="text-link">myaccount.google.com/connections</a>. After that, the stored tokens stop working. Files already downloaded are not deleted by this step and have to be deleted separately.</p>
+
+      <h2>7. Your rights and contact</h2>
+      <p>If you believe this program holds personal data about you, you can ask for access, correction or deletion under the Brazilian data protection law (LGPD) or the GDPR. Our e-mail addresses are at the foot of every page of this website.</p>
+
+    </div>
+
+  </main>
+
+  <footer id="footer" role="contentinfo"></footer>
+
+  <script type="module" src="assets/js/main.min.js?v=66dc802956"></script>
+  <script src="assets/js/analytics.min.js?v=66dc802956" defer></script>
+</body>
+</html>

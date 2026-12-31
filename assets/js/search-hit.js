@@ -19,8 +19,8 @@
    The note lives in sessionStorage, which the browser discards with the tab,
    and is deleted as soon as it is read. privacy.html says so.
    ============================================================ */
-import { normalize } from './search-engine.js?v=a07fea480c';
-import { scrollToEl } from './smooth-scroll.js?v=a07fea480c';
+import { normalize } from './search-engine.js?v=66dc802956';
+import { scrollToEl } from './smooth-scroll.js?v=66dc802956';
 
 const KEY = 'nipscern_search_hit';
 const MAX_AGE = 60000;
